@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sgiscorpio-dot/etsy-guard-mcp",
+  "description": "Etsy profit calculator, USPTO trademark risk scanner & SEO auditor for sellers.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/sgiscorpio-dot/etsy-guard-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://etsy-guard.cloud.run/mcp"
+    }
+  ]
+}
