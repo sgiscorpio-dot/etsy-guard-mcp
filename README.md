@@ -6,6 +6,47 @@ Stop losing money to hidden Etsy fees (like 6.5% transaction fees on shipping an
 
 ---
 
+## ⚡ Try These 3 Prompts to See the Difference
+
+Generic AI models often guess Etsy fees and miss live USPTO trademarks. After connecting `https://etsy-guard.cloud.run/mcp`, try these **3 free checks** to see real data in action:
+
+### 1. Catch Live USPTO Trademarks (with Registration Numbers)
+> `Check trademark risk in Class 025 for: "Patagonia", "Boy Mom", and "handmade linen romper".`
+
+**What you'll see:**
+- Instant block on known POD strike phrases (`Boy Mom`)
+- Live USPTO match for `Patagonia` (exact match ranked first: **Patagonia, Inc.**, Reg. No. `7779345`, Class `025`)
+- Verified `LOW` risk on `handmade linen romper` (0 active conflicts in the live database)
+
+### 2. Calculate True Net Profit (Incl. 2026 Regional Fees & Caps)
+> `Calculate my exact Etsy net profit and break-even price for a $40 item shipped to the UK with $10 cost, $6 actual shipping, $5 shipping charged, and 12% Offsite Ads enabled.`
+
+**What you'll see:**
+- Exact line-by-line breakdown: listing fee ($0.20), 6.5% transaction fee (item + shipping), **2026 UK regulatory operating fee (0.48%)**, payment processing fee, and Offsite Ads (with the $100 cap enforced)
+- True net profit, real margin %, and minimum break-even price
+
+### 3. Pre-Publish Listing Audit
+> `Audit this Etsy listing before I publish — Title: "Cute Onesie Stanley Cup Sticker for Boy Mom", Tags: ["onesie", "stanley", "boy mom", "boy mom gift", "cute sticker"]`
+
+**What you'll see:**
+- High-risk trademark terms flagged inside your title & tags
+- Duplicate/wasted tag checks and title length audit
+- Safer alternative phrasing suggestions you can paste straight into Etsy
+
+---
+
+### Why Sellers Upgrade to Pro ($12/mo)
+
+| Scenario | Free Tier (3 checks/day) | Pro Plan ($12/mo) |
+| --- | --- | --- |
+| Quick spot-check before publishing | ✅ 3 calls/day, no sign-up | ✅ Unlimited calls |
+| Bulk keyword screening & store audits | Limited | ✅ Unlimited |
+| Live USPTO lookup + 2026 fee engine | ✅ Included | ✅ Included |
+
+> **Do the math:** One trademark takedown can cost hundreds in lost sales or put your shop at risk. Misjudging UK/FR regulatory fees or Offsite Ads by just $2–$3 per order quietly eats **$20–$30/month** across 10 SKUs. Pro pays for itself the first time it catches a risky phrase or fixes a mispriced listing.
+
+---
+
 ## Why Etsy Guard MCP?
 
 - **True Net Profit Math**: Accounts for Etsy's `$0.20` listing fee, `6.5%` transaction fee *including buyer-paid shipping*, market-specific payment processing + regulatory fees (`US`, `UK`, `CA`, `EU`), and `12%` / `15%` Offsite Ads fees (with the `$100` cap) — plus exact breakeven price.
