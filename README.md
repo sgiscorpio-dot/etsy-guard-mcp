@@ -182,7 +182,7 @@ Add this to your `claude_desktop_config.json` or `.cursor/mcp.json`:
 {
   "mcpServers": {
     "etsy-guard": {
-      "url": "https://your-etsy-guard-domain.com/mcp",
+      "url": "https://etsy-guard.cloud.run/mcp",
       "headers": {
         "Authorization": "Bearer eg_live_YOUR_API_KEY"
       }
@@ -213,7 +213,7 @@ Add this to your `claude_desktop_config.json` or `.cursor/mcp.json`:
 Configure your Creem webhook endpoint to point to:
 
 ```text
-POST https://your-etsy-guard-domain.com/webhooks/creem
+POST https://etsy-guard.cloud.run/webhooks/creem
 ```
 
 - Every incoming webhook is verified via HMAC-SHA256 (`creem-signature` header) using `CREEM_WEBHOOK_SECRET`.
