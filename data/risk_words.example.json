@@ -1,0 +1,42 @@
+[
+  {
+    "term": "onesie",
+    "category": "Apparel & Baby",
+    "class_code": "025",
+    "risk_level": "HIGH",
+    "note": "Registered trademark owned by Gerber Childrenswear LLC. Actively enforced on Etsy.",
+    "safe_alternative": "baby bodysuit, infant romper"
+  },
+  {
+    "term": "velcro",
+    "category": "Craft & Fasteners",
+    "class_code": "026",
+    "risk_level": "HIGH",
+    "note": "Registered trademark of Velcro BVBA. Frequently enforced against generic usage.",
+    "safe_alternative": "hook and loop fastener"
+  },
+  {
+    "term": "popsicle",
+    "category": "Food & Kitchen / Party",
+    "class_code": "030",
+    "risk_level": "HIGH",
+    "note": "Registered trademark owned by Unilever.",
+    "safe_alternative": "ice pop, frozen pop"
+  },
+  {
+    "term": "frisbee",
+    "category": "Toys & Sports",
+    "class_code": "028",
+    "risk_level": "HIGH",
+    "note": "Registered trademark owned by Wham-O.",
+    "safe_alternative": "flying disc, throwing disc"
+  },
+  {
+    "term": "chapstick",
+    "category": "Beauty & Bath",
+    "class_code": "003",
+    "risk_level": "HIGH",
+    "note": "Registered trademark. Enforced on handmade lip balm holders and keychains.",
+    "safe_alternative": "lip balm, lip balm holder"
+  }
+]

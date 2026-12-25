@@ -1,0 +1,23 @@
+# Python & virtualenvs
+.venv/
+vendor/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Environment & local databases
+.env
+.firebaserc
+*.db
+*.db-journal
+*.sqlite3
+
+# Protect private proprietary trademark risk dictionary (commit data/risk_words.example.json instead)
+data/risk_words.json
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/

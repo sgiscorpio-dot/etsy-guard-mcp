@@ -1,0 +1,133 @@
+{
+  "version": "2026-06-22",
+  "source_note": "Etsy seller fee schedules including Regulatory Operating Fee updates effective June 22, 2026. Listing fee is billed in USD ($0.20). Payment processing applies to tax-inclusive order total; transaction and regulatory fees apply to pre-tax item + shipping total.",
+  "offsite_ads_tiers": {
+    "none": 0.0,
+    "12%": 0.12,
+    "15%": 0.15
+  },
+  "offsite_ads_cap_usd": 100.0,
+  "markets": {
+    "US": {
+      "name": "United States",
+      "currency": "USD",
+      "listing_fee_usd": 0.20,
+      "transaction_fee_rate": 0.065,
+      "payment_processing_fee_rate": 0.03,
+      "payment_processing_fixed_fee": 0.25,
+      "regulatory_operating_fee_rate": 0.0,
+      "offsite_ads_rate_standard": 0.15,
+      "offsite_ads_rate_high_volume": 0.12
+    },
+    "UK": {
+      "name": "United Kingdom",
+      "currency": "GBP",
+      "listing_fee_usd": 0.20,
+      "transaction_fee_rate": 0.065,
+      "payment_processing_fee_rate": 0.04,
+      "payment_processing_fixed_fee": 0.20,
+      "regulatory_operating_fee_rate": 0.0048,
+      "offsite_ads_rate_standard": 0.15,
+      "offsite_ads_rate_high_volume": 0.12
+    },
+    "CA": {
+      "name": "Canada",
+      "currency": "CAD",
+      "listing_fee_usd": 0.20,
+      "transaction_fee_rate": 0.065,
+      "payment_processing_fee_rate": 0.03,
+      "payment_processing_fixed_fee": 0.25,
+      "regulatory_operating_fee_rate": 0.0050,
+      "offsite_ads_rate_standard": 0.15,
+      "offsite_ads_rate_high_volume": 0.12
+    },
+    "EU": {
+      "name": "European Union (Standard)",
+      "currency": "EUR",
+      "listing_fee_usd": 0.20,
+      "transaction_fee_rate": 0.065,
+      "payment_processing_fee_rate": 0.04,
+      "payment_processing_fixed_fee": 0.30,
+      "regulatory_operating_fee_rate": 0.0,
+      "offsite_ads_rate_standard": 0.15,
+      "offsite_ads_rate_high_volume": 0.12
+    },
+    "FR": {
+      "name": "France",
+      "currency": "EUR",
+      "listing_fee_usd": 0.20,
+      "transaction_fee_rate": 0.065,
+      "payment_processing_fee_rate": 0.04,
+      "payment_processing_fixed_fee": 0.30,
+      "regulatory_operating_fee_rate": 0.0114,
+      "offsite_ads_rate_standard": 0.15,
+      "offsite_ads_rate_high_volume": 0.12
+    },
+    "IT": {
+      "name": "Italy",
+      "currency": "EUR",
+      "listing_fee_usd": 0.20,
+      "transaction_fee_rate": 0.065,
+      "payment_processing_fee_rate": 0.04,
+      "payment_processing_fixed_fee": 0.30,
+      "regulatory_operating_fee_rate": 0.0080,
+      "offsite_ads_rate_standard": 0.15,
+      "offsite_ads_rate_high_volume": 0.12
+    },
+    "ES": {
+      "name": "Spain",
+      "currency": "EUR",
+      "listing_fee_usd": 0.20,
+      "transaction_fee_rate": 0.065,
+      "payment_processing_fee_rate": 0.04,
+      "payment_processing_fixed_fee": 0.30,
+      "regulatory_operating_fee_rate": 0.0088,
+      "offsite_ads_rate_standard": 0.15,
+      "offsite_ads_rate_high_volume": 0.12
+    },
+    "HU": {
+      "name": "Hungary",
+      "currency": "HUF",
+      "listing_fee_usd": 0.20,
+      "transaction_fee_rate": 0.065,
+      "payment_processing_fee_rate": 0.04,
+      "payment_processing_fixed_fee": 0.30,
+      "regulatory_operating_fee_rate": 0.0197,
+      "offsite_ads_rate_standard": 0.15,
+      "offsite_ads_rate_high_volume": 0.12
+    },
+    "VN": {
+      "name": "Vietnam",
+      "currency": "USD",
+      "listing_fee_usd": 0.20,
+      "transaction_fee_rate": 0.065,
+      "payment_processing_fee_rate": 0.045,
+      "payment_processing_fixed_fee": 0.25,
+      "regulatory_operating_fee_rate": 0.0124,
+      "offsite_ads_rate_standard": 0.15,
+      "offsite_ads_rate_high_volume": 0.12
+    },
+    "IN": {
+      "name": "India",
+      "currency": "INR",
+      "listing_fee_usd": 0.20,
+      "transaction_fee_rate": 0.065,
+      "payment_processing_fee_rate": 0.045,
+      "payment_processing_fixed_fee": 0.25,
+      "regulatory_operating_fee_rate": 0.0005,
+      "offsite_ads_rate_standard": 0.15,
+      "offsite_ads_rate_high_volume": 0.12
+    },
+    "TR": {
+      "name": "Türkiye",
+      "currency": "TRY",
+      "listing_fee_usd": 0.20,
+      "transaction_fee_rate": 0.065,
+      "payment_processing_fee_rate": 0.065,
+      "payment_processing_fixed_fee": 0.25,
+      "regulatory_operating_fee_rate": 0.0167,
+      "offsite_ads_rate_standard": 0.15,
+      "offsite_ads_rate_high_volume": 0.12
+    }
+  }
+}

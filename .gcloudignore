@@ -1,0 +1,16 @@
+.git/
+.env*
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.cache/
+tests/
+*.db
+*.db-journal
+*.sqlite3
+Dockerfile
+start.sh
+README.md
